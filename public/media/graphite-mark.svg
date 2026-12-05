@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Traceweek mark">
+  <rect width="64" height="64" fill="#1e262c"/>
+  <rect x="10" y="36" width="4" height="16" fill="#8ea0a8"/>
+  <rect x="16" y="28" width="4" height="24" fill="#8ea0a8"/>
+  <rect x="22" y="32" width="4" height="20" fill="#8ea0a8"/>
+  <rect x="34" y="18" width="4" height="34" fill="#14c4d4"/>
+  <rect x="40" y="24" width="4" height="28" fill="#14c4d4"/>
+  <rect x="46" y="14" width="4" height="38" fill="#14c4d4"/>
+</svg>

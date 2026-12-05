@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 80" role="img" aria-label="Seven graphite bars beside seven cyan bars">
+  <rect width="240" height="80" fill="#1e262c"/>
+  <g fill="#8ea0a8">
+    <rect x="16" y="46" width="8" height="18"/>
+    <rect x="28" y="38" width="8" height="26"/>
+    <rect x="40" y="44" width="8" height="20"/>
+    <rect x="52" y="32" width="8" height="32"/>
+    <rect x="64" y="48" width="8" height="16"/>
+    <rect x="76" y="36" width="8" height="28"/>
+    <rect x="88" y="42" width="8" height="22"/>
+  </g>
+  <rect x="112" y="16" width="2" height="48" fill="#14c4d4"/>
+  <g fill="#14c4d4">
+    <rect x="128" y="30" width="8" height="34"/>
+    <rect x="140" y="22" width="8" height="42"/>
+    <rect x="152" y="34" width="8" height="30"/>
+    <rect x="164" y="14" width="8" height="50"/>
+    <rect x="176" y="26" width="8" height="38"/>
+    <rect x="188" y="18" width="8" height="46"/>
+    <rect x="200" y="24" width="8" height="40"/>
+  </g>
+</svg>
